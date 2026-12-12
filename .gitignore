@@ -1,0 +1,24 @@
+# Large sequencing files
+*.fastq
+*.fastq.gz
+*.qza
+*.qzv
+
+# Large sequencing output
+aquafort_mifish_output/
+# Large sequencing files
+*.fastq
+*.fastq.gz
+*.qza
+*.qzv
+
+# Large sequencing runs
+aquafort_mifish_output/runs/
+# Large sequencing files
+*.fastq
+*.fastq.gz
+*.qza
+*.qzv
+
+# Large sequencing runs
+aquafort_mifish_output/runs/

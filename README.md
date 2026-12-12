@@ -1,4 +1,3 @@
-
 Background
 Aquafort is an offshore aquaculture platform developed by the University of New Hampshire (UNH) to research more sustainable aquaculture practices. Between April 2023 to January 2025, eDNA samples were collected from the Aquafort to determine what species of fish were present in the surrounding area. eDNA samples were amplified using MiFish PCR Primers which target the 12s rRNA gene. This gene contains enough variability to identify fish to species.
 I analyzed the Aquafort eDNA data to determine which species of fish were present in the environment. This information is helpful for understanding the community of fish inside and around the aquafort. It can also demonstrate whether MiFish PCR primers are useful in aquaculture research.
